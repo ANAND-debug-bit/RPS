@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Certifcate</title>
+        <link rel="stylesheet" href="{{url_for('static' , filename = 'style.css')}}">
+    </head>
+    <body>
+        <h1>Certificate of victory</h1>
+        <p>Awarded to {{player_name}} </p>
+        <p>Final score: {{user_score}} - {{ai_score}} </p>
+        <p>{{awarded_on}}</p>
+        <button type="button" class="no-print" onclick="window.print()">Print</button>
+        <p class="no-print"><a href="{{url_for('home')}}">Back to the game</a> </p>
+    </body>
+</html>

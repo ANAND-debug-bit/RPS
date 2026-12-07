@@ -1,5 +1,5 @@
 import os
-from datetime import timedelta
+from datetime import date, timedelta
 
 from flask import Flask, render_template, request, session
 import game
@@ -69,11 +69,11 @@ def play():
             session["ai_score"] = session["ai_score"] + 1
             return render_template('lose.html', user_move=user_move, ai_move=ai_move)
     
-@app.route('/certificate')
-def certificate():
-    return render_template('certificate.html')
 
 if __name__ == '__main__':
     app.run(debug=True)
+
+
+
 
 
