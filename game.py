@@ -37,7 +37,7 @@ def main():
         user_move = input("Enter your move(rock , paper ,scissors) or q to quit: ").lower().strip()
 
         if user_move == "q" :
-            print(\nStatistics:)
+            print("\nStatistics:")
             print(f"\nTotal no. of rounds played are {user_score + ai_score + tie_rounds}.")
             print(f"You scored {user_score} points. ")
             print(f"AI scored {ai_score} points. ")
