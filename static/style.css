@@ -26,3 +26,22 @@ button{
     background-color: #f0f0f0;
 }
 
+button:active{
+    background-color:grey;
+}
+
+a{
+    color:yellow;
+}
+ ul{font-size: 21px;
+}
+
+input{
+    font-family: 'Agrave Pro' , system-ui;
+    width: 250px;
+    height :40px;
+    border: 2px solid black;
+    border-radius: 9px;
+    font-size: 21px;
+    padding: 6px;
+}
