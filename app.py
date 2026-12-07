@@ -69,11 +69,25 @@ def play():
             session["ai_score"] = session["ai_score"] + 1
             return render_template('lose.html', user_move=user_move, ai_move=ai_move)
     
+@app.route('/certificate' , methods=['POST'])
+def certificate():
+    initialize_session()
+    if session["user_score"] <= session["ai_score"]:
+        return render_template(
+            'quit.html' ,
+            user_score = session["user_score"] ,
+            ai_score = session["ai_score"] , 
+            tie_round=session["tie_round"]
+        )
+
+    player_name = request.form.get('player_name' , '').strip() or "Player"
+    return render_template(
+        'certificate.html' , 
+        player_name=player_name , 
+        user_score = session["user_score"] ,
+        ai_score = session["ai_score"] , 
+        awarded_on = date.today().strftime("%B %d , %Y")
+    )
 
 if __name__ == '__main__':
     app.run(debug=True)
-
-
-
-
-
