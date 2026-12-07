@@ -9,7 +9,7 @@ body{
     background-image: url('bg.png');
     background-size: cover;
     gap: 2px;
-    font-family: 'Agrave Pro', system-ui;
+    font-family: 'Source Sans 3 ' , sans-serif ;
     font-weight: 400;
     color: white;
     font-size: 24px;
@@ -51,3 +51,15 @@ input{
     font-size: 21px;
     padding: 6px;
 }
+
+input{
+    font-family: 'Source Sans 3 ' , sans-serif;
+    width: 250px;
+    height:40 px;
+    border: 2px solid black;
+    border-radius: 9px;
+    font-size: 21px;
+    padding: 6px;
+
+}
+
