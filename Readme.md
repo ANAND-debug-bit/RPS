@@ -41,3 +41,7 @@ and also after quitting if your score is greater than AI score then you will be 
 Play it online: [rps-eight-rho.vercel.app](https://rps-eight-rho.vercel.app)
 
 Made by [ANAND-debug-bit](https://github.com/ANAND-debug-bit)
+
+## Background Credits
+
+https://in.pinterest.com/pin/621285711146350644/
